@@ -1,4 +1,4 @@
-# Augment Research Foundry
+# augment research foundry
 
 Building secure, privacy-preserving infrastructure — tools that give people control over their own data.
 
@@ -16,4 +16,4 @@ Features include a dead man's switch that can automatically destroy volume keys 
 
 ---
 
-*Research is messier than it looks. We build tools to make the infrastructure invisible.*
+*research is messier than it looks. we build tools to make the infrastructure invisible.*
