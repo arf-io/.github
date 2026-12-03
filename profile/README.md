@@ -31,9 +31,12 @@ research is described at [arf.io](https://arf.io/); the projects below are open 
 |---|---|---|
 | **Session, but Better** | Session Desktop with real full-screen calls, screen sharing and multiple live accounts. Fully compatible with Session. | [repo](https://github.com/arf-io/session-desktop) · [releases](https://github.com/arf-io/session-desktop/releases) |
 | **Monoscope** | CRT display simulation. | [repo](https://github.com/arf-io/monoscope) · [arf.io](https://arf.io/monoscope.html) |
-| **Nocturne SDK** | Terminal component SDK. | [repo](https://github.com/arf-io/nocturne-sdk) · [TUI SDK](https://github.com/arf-io/nocturne-tui-sdk) · [arf.io](https://arf.io/nocturne.html) |
+| **Nocturne SDK** | Terminal component SDK. | [repo](https://github.com/arf-io/nocturne-sdk) · [arf.io](https://arf.io/nocturne.html) |
 | **COMPLETE-ME** | Shell completion with live context. | [repo](https://github.com/arf-io/COMPLETE-ME) · [arf.io](https://arf.io/complete-me.html) |
 | **TeaGardenFS** | An encrypted filesystem stored in a Telegram group you own. | [repo](https://github.com/arf-io/teagarden-fs) · [arf.io](https://arf.io/teagarden-fs.html) |
+| **Target Disk Mode** | Linux driver that reads the disk of an Intel Mac over Thunderbolt. | [repo](https://github.com/arf-io/target-disk-mode) · [page](https://arf-io.github.io/target-disk-mode/) |
+| **Omarchy for Intel Macs** | Omarchy with T2, audio, input and fan support. | [repo](https://github.com/arf-io/omarchy-intel-mac) |
+| **Leash** | One place to see and steer coding agents. Prototype. | [repo](https://github.com/arf-io/leash) |
 
 Forks we contribute to: [Sunshine](https://github.com/arf-io/Sunshine),
 [moonlight-qt](https://github.com/arf-io/moonlight-qt),
